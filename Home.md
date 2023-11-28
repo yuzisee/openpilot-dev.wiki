@@ -8,7 +8,7 @@ git checkout FETCH_HEAD
 cd ~/Documents/llvm/llvm
 cmake -S . -B ~/Documents/llvm-llvm.build
 cd ~/Documents/llvm-llvm.build
-cmake --build . --parallel
+cmake --build . # LLVM is too large to build in parallel on this computer, don't try it will get stuck.
 find . -iname 'LLVMConfig.cmake'
 
 cd ~/Documents/llvm/clang
