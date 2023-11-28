@@ -18,7 +18,7 @@ cmake --build . --parallel
 find . -name ClangConfig.cmake
 ```
 
-# ===
+---
 
 # Qt6
 ```
@@ -33,7 +33,7 @@ find . -iname 'QtFileConfigure.txt.in'
 ```
 # …
 
-# ===
+---
 
 ```
 # clone with --resurse-submodules
