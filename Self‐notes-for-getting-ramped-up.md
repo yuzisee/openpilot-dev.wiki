@@ -1,3 +1,4 @@
+```
 clang --version
 git init
 git remote add origin https://github.com/llvm/llvm-project.git
@@ -15,10 +16,12 @@ LLVM_DIR=/Users/joseph/Documents/llvm-lvvm.build cmake -S . -B ~/Documents/llvm-
 cd ~/Documents/llvm-clang.build
 cmake --build . --parallel
 find . -name ClangConfig.cmake
+```
 
 # ===
 
 # Qt6
+```
 cd qt
 ./configure
 cmake --build . --parallel
@@ -27,18 +30,20 @@ sudo cmake --install .
 cd /usr/local/Qt-6.6.0/lib/cmake/Qt6
 find . -iname 'Qt6Config.cmake'
 find . -iname 'QtFileConfigure.txt.in'
-
-# ...
+```
+# …
 
 # ===
 
+```
 # clone with --resurse-submodules
 git submodule update --init
 python3 -m ensurepip --upgrade
 pip3 install pycapnp
 pip3 install smbus2
+```
 
 # ======
 # RESULT
 # ======
-PATH=$PATH:/tmp/qttools/bin PYTHONPATH=/Users/joseph/Documents/openpilot-dev python3 selfdrive/ui/update_translations.py
+`PATH=$PATH:/tmp/qttools/bin PYTHONPATH=/Users/joseph/Documents/openpilot-dev python3 selfdrive/ui/update_translations.py`
