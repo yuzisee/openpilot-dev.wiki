@@ -43,7 +43,5 @@ pip3 install pycapnp
 pip3 install smbus2
 ```
 
-# ======
 # RESULT
-# ======
 `PATH=$PATH:/tmp/qttools/bin PYTHONPATH=/Users/joseph/Documents/openpilot-dev python3 selfdrive/ui/update_translations.py`
